@@ -9,3 +9,10 @@
 - **Finding:** Sandwich have the most amount of food waste
 - **Limits:** The limits of this data is its not complete. With missing days the results might get skewed and we don't know if these products are the only one have waste per day.
 - **AI use:** None
+- ## Lab 2: Canteen Food Waste
+- **Practcing Python drills with the following sections:**
+- 1. Variables, operators, conditions
+- 2. Loops
+- 3. List and Dictionaries
+- 4. Files
+- 5. Debugging log
